@@ -11,3 +11,5 @@
 | 7 | User should be able to View Personal file | High | Health Safety Officer, Producers, employees need to be able to see their own results |
 | 8 | User should be able to modify personal record | High | User needs to be to record daily temp and site check-in|
 | 9 | HSO should be able to Modify records | High | Health Safety Officer needs to be able to update records |
+| 10 | HSO should be able to notify personnel of test results | High | Health Safety Officer needs to be able to update records |
+| 11 | HSO should be able to notify production of health problems | High | Health Safety Officer needs to be able to update records |
