@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/ayoutzy/Its_a_GO/main/pics/Use-Case-2.png)
+<img src="https://raw.githubusercontent.com/ayoutzy/Its_a_GO/main/pics/Use-Case-2.png" width="50%">
