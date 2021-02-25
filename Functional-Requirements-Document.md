@@ -3,7 +3,7 @@
 | ID | Requirement | Priority | Comment |
 | --- | --- | --- | --- |
 | 1 | User should be able to create account | High | user needs to be able to create an account |
-| 2 | User should be able to Log into account | High | user needs to be able to access account |
+| 2 | User should be able to Logon account | High | user needs to be able to access account |
 | 3 | HSO should be able to create record | High | Health Safety Officer (HSO) needs to be able to create records|
 | 4 | HSO should be able to Inactivate Personnel | High | Health Safety Officer needs to be able to deactivate user accounts|
 | 5 | HSO should be able to Perform Searches | High | Health Safety Officer needs to be able to search all records |
@@ -31,3 +31,4 @@
 | 27 | HSO should be able to Create Active Personnel Report | High | Includes #9  |
 | 28 | HSO should be able to Create Inactive Personnel Report | High | Includes #9  |
 | 29 | HSO should be able to Create Daily Testing Schedule Report | High | Includes #9  |
+| 30 | User should be able to Logoff account | High |  |
