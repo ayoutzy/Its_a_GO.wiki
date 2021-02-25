@@ -1,1 +1,1 @@
-<img src="https://raw.githubusercontent.com/ayoutzy/Its_a_GO/main/pics/Use-Case-2.png" width="50%">
+<img src="https://raw.githubusercontent.com/ayoutzy/Its_a_GO/main/pics/Use-Case-2a.png" width="50%">
