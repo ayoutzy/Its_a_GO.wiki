@@ -11,3 +11,5 @@
 [Registration Sequence Diagram](https://github.com/ayoutzy/Its_a_GO/wiki/Registration-Sequence-Diagram)
 
 [Login Sequence Diagram](https://github.com/ayoutzy/Its_a_GO/wiki/Login-Sequence-Diagram)
+
+[General User Sequence Diagram](https://github.com/ayoutzy/Its_a_GO/wiki/General-User-Sequence-Diagram)
