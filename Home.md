@@ -9,3 +9,5 @@
 [Improved Use-Case Diagram](https://github.com/ayoutzy/Its_a_GO/wiki/Improved-Use-Case-Diagram)
 
 [Registration Sequence Diagram](https://github.com/ayoutzy/Its_a_GO/wiki/Registration-Sequence-Diagram)
+
+[Login Sequence Diagram](https://github.com/ayoutzy/Its_a_GO/wiki/Login-Sequence-Diagram)
