@@ -1,1 +1,1 @@
-<https://raw.githubusercontent.com/ayoutzy/Its_a_GO/main/pics/Login_Sequence_Diagram.png" width="60%">
+<img src="https://raw.githubusercontent.com/ayoutzy/Its_a_GO/main/pics/Login_Sequence_Diagram.png" width="60%">
