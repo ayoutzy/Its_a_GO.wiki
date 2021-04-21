@@ -14,7 +14,7 @@
 
 [General User Sequence Diagram](https://github.com/ayoutzy/Its_a_GO/wiki/General-User-Sequence-Diagram)
 
-[HSO Report Creation](https://github.com/ayoutzy/Its_a_GO/wiki/HSO_Create_Reports)
+[HSO Reports Creation](https://github.com/ayoutzy/Its_a_GO/wiki/HSO_Create_Reports)
 
 [HSO Modify User Accounts](https://github.com/ayoutzy/Its_a_GO/wiki/HSO_Modify_User_Account)
 
