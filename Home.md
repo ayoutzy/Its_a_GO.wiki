@@ -13,3 +13,11 @@
 [Login Sequence Diagram](https://github.com/ayoutzy/Its_a_GO/wiki/Login-Sequence-Diagram)
 
 [General User Sequence Diagram](https://github.com/ayoutzy/Its_a_GO/wiki/General-User-Sequence-Diagram)
+
+[HSO Report Creation](https://github.com/ayoutzy/Its_a_GO/wiki/HSO_Create_Reports)
+
+[HSO Modify User Accounts](https://github.com/ayoutzy/Its_a_GO/wiki/HSO_Modify_User_Account)
+
+[Production Staff Reports](https://github.com/ayoutzy/Its_a_GO/wiki/Production_Staff_Reports)
+
+[Notifications](https://github.com/ayoutzy/Its_a_GO/wiki/Notification)
