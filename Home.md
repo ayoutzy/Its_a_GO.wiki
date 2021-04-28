@@ -21,3 +21,5 @@
 [Production Staff Reports](https://github.com/ayoutzy/Its_a_GO/wiki/Production-Staff-Reports)
 
 [Notifications](https://github.com/ayoutzy/Its_a_GO/wiki/Notification)
+
+[User View Personal Record](https://github.com/ayoutzy/Its_a_GO/wiki/Notification)
