@@ -4,9 +4,7 @@
 
 [Non-Functional Requirements Document](https://github.com/ayoutzy/Its_a_GO/wiki/Non-Functional-Requirements-Document)
 
-[Use-Case Diagram](https://github.com/ayoutzy/Its_a_GO/wiki/Use-Case-Diagram)
-
-[Improved Use-Case Diagram](https://github.com/ayoutzy/Its_a_GO/wiki/Improved-Use-Case-Diagram)
+[Use-Case Diagram](https://github.com/ayoutzy/Its_a_GO/wiki/Improved-Use-Case-Diagram)
 
 [Registration Sequence Diagram](https://github.com/ayoutzy/Its_a_GO/wiki/Registration-Sequence-Diagram)
 
