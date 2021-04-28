@@ -24,5 +24,5 @@
 
 [User View Personal Record](https://github.com/ayoutzy/Its_a_GO/wiki/User-View-Record)
 
-[User View Test Results](https://github.com/ayoutzy/Its_a_GO/wiki/User-View-Record)
+[User View Test Results](https://github.com/ayoutzy/Its_a_GO/wiki/User-View-Test-Results)
  
