@@ -57,3 +57,5 @@
 [User Input Daily Attendance Not Working](https://github.com/ayoutzy/Its_a_GO/wiki/User-Daily-Attendance-Input-Not-Working)
 
 [User Input Daily Attendance Working](https://github.com/ayoutzy/Its_a_GO/wiki/User-Daily-Attendance-Input-Working)
+
+[User LogOff](https://github.com/ayoutzy/Its_a_GO/wiki/User-LogOff)
