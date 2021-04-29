@@ -33,3 +33,5 @@
 [Daily Testing Schedule Creation](https://github.com/ayoutzy/Its_a_GO/wiki/Daily-Testing-Schedule-Creation)
 
 [InActive Personnel Report Creation](https://github.com/ayoutzy/Its_a_GO/wiki/InActive-Personnel-Report-Creation)
+
+[HSO Personnel Account Creation](https://github.com/ayoutzy/Its_a_GO/wiki/HSO-Personnel-Account-Creation)
