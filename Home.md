@@ -48,6 +48,8 @@
 
 [View Active Employee Report](https://github.com/ayoutzy/Its_a_GO/wiki/View-Active-Employee-Report)
 
+[View Site Attendance Report](https://github.com/ayoutzy/Its_a_GO/wiki/View-Site-Attendance-Report)
+
 [View Daily Testing Report](https://github.com/ayoutzy/Its_a_GO/wiki/View-Daily-Testing-Report)
 
 [View InActive Employee Report](https://github.com/ayoutzy/Its_a_GO/wiki/View-InAction-Employee-Report)
