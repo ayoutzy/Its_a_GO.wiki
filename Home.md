@@ -35,3 +35,5 @@
 [InActive Personnel Report Creation](https://github.com/ayoutzy/Its_a_GO/wiki/InActive-Personnel-Report-Creation)
 
 [HSO Personnel Account Creation](https://github.com/ayoutzy/Its_a_GO/wiki/HSO-Personnel-Account-Creation)
+
+[Personnel Inactivate](https://github.com/ayoutzy/Its_a_GO/wiki/Personnel-Inactivate)
