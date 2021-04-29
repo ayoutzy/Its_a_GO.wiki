@@ -1,0 +1,1 @@
+<img src="https://github.com/ayoutzy/Its_a_GO/blob/main/pics/HSO_Personnel_Inactivate.png" width="75%">
