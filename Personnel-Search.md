@@ -1,1 +1,1 @@
-<img src="https://github.com/ayoutzy/Its_a_GO/blob/main/pics/HSO_Search_Personnel.png" width="75%">
+<img src="https://github.com/ayoutzy/Its_a_GO/blob/main/pics/HSO_Search%20_Personnel.png" width="75%">
