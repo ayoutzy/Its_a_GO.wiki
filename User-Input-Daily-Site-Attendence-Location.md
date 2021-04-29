@@ -1,0 +1,1 @@
+<img src="https://github.com/ayoutzy/Its_a_GO/blob/main/pics/User_SiteAttendence_Location%20A.png" width="75%">
