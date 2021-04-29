@@ -40,4 +40,4 @@
 
 [Personnel Search](https://github.com/ayoutzy/Its_a_GO/wiki/Personnel-Search)
 
-[Site Attendance Report Creation](https://github.com/ayoutzy/Its_a_GO/wiki/Personnel-Search)
+[Site Attendance Report Creation](https://github.com/ayoutzy/Its_a_GO/wiki/Site-Attendance-Report)
