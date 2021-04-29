@@ -45,3 +45,5 @@
 [Production Notification](https://github.com/ayoutzy/Its_a_GO/wiki/Production-Notification)
 
 [User Notification](https://github.com/ayoutzy/Its_a_GO/wiki/User-Notification)
+
+[View Active Employee Report[(https://github.com/ayoutzy/Its_a_GO/wiki/View-Active-Employee-Report)
