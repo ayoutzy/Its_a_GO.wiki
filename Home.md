@@ -61,3 +61,5 @@
 [User LogOff](https://github.com/ayoutzy/Its_a_GO/wiki/User-LogOff)
 
 [User Input Daily Site Attendance Location A](https://github.com/ayoutzy/Its_a_GO/wiki/User-Input-Daily-Site-Attendance-Location-A)
+
+[User Daily Input Site Attendance Offsite](https://github.com/ayoutzy/Its_a_GO/wiki/User-Daily-Site-Attendance-Offsite)
