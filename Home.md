@@ -47,3 +47,5 @@
 [User Notification](https://github.com/ayoutzy/Its_a_GO/wiki/User-Notification)
 
 [View Active Employee Report](https://github.com/ayoutzy/Its_a_GO/wiki/View-Active-Employee-Report)
+
+[View Daily Testing Report](https://github.com/ayoutzy/Its_a_GO/wiki/View-Daily-Testing-Report)
